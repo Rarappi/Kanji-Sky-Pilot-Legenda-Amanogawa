@@ -415,6 +415,37 @@ body.rm .epi-fly{animation:none;opacity:1;bottom:12%}
 .boss-q{min-height:7.4rem}
 .boss-q .q-t,.boss-q .q-rom,.boss-q .q-tj{font-size:.76rem}
 .boss-q .q-main{font-size:1.45rem}.boss-q .q-sent{font-size:1.2rem;line-height:1.5}.boss-q .q-kana{font-size:1.7rem}.boss-q .q-kj{font-size:2.5rem}.boss-q .q-seq{font-size:1.6rem}
+/* ===== Tahap 4: Dojo Hokusai, ringkasan misi, papan skor, pencapaian ===== */
+.hub.dojo{background:linear-gradient(180deg,#160b24,#4a1a3a 55%,#241446)}
+.hk-card{display:flex;gap:.8rem;padding:.7rem;align-items:flex-start}.hk-fig{width:96px;height:120px;flex:0 0 auto}.hk-fig svg{width:100%;height:100%}.hk-fig.sm{width:64px;height:78px;overflow:hidden;margin-top:.5rem}
+.hk-tx{flex:1;min-width:0}.hk-tx b{color:var(--gold);font-size:1.05rem}.hk-tx p{margin:.3rem 0 .5rem;line-height:1.5;font-size:.92rem}
+.hk-btns{display:flex;gap:.6rem;margin:.7rem 0}.hk-btns .btn{flex:1}
+.hk-tabs{padding:.3rem 0;justify-content:flex-start!important}.hk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(82px,1fr));gap:.5rem;padding-bottom:1.5rem}
+.hk-c{appearance:none;background:var(--plate);border:1.5px solid rgba(255,201,74,.4);border-radius:14px;padding:.45rem .2rem;color:var(--txt);text-align:center;cursor:pointer;min-height:92px}
+.hk-c b{display:block;font-size:2rem;font-weight:700;line-height:1.15}.hk-c small{display:block;color:var(--mut);font-size:.7rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 .2rem}.hk-c em{font-style:normal;color:var(--gold);font-size:.8rem;letter-spacing:.05em}
+.hk-c.lock{opacity:.5;border-color:rgba(255,255,255,.2)}
+.hkl{background:linear-gradient(180deg,#160b24,#3a1a4a 60%,#1a1038);align-items:stretch}
+.hk-top{display:flex;gap:.6rem;align-items:center;padding:.2rem 1rem}.hk-say{flex:1;padding:.55rem .8rem;font-size:.92rem;line-height:1.45;min-height:52px}
+.hk-steps{display:flex;justify-content:center;gap:.4rem;padding:.4rem 1rem}.hk-steps span{padding:.25rem .7rem;border-radius:99px;border:1px solid rgba(255,255,255,.25);font-size:.8rem;font-weight:700;color:var(--mut)}.hk-steps span.on{background:var(--gold);color:#2a1a00;border-color:var(--gold)}
+.hk-box{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}.hk-box canvas{border-radius:16px;border:2px solid rgba(255,201,74,.55);box-shadow:0 0 24px rgba(255,201,74,.18);touch-action:none}
+.hk-info{text-align:center;padding:.3rem 1rem;line-height:1.5}.hk-info small{color:var(--mut)}.hk-k{color:var(--gold);font-size:1.3rem}
+.hk-ctl{display:flex;gap:.6rem;justify-content:center;padding:.5rem 1rem calc(.8rem + env(safe-area-inset-bottom))}.hk-ctl .btn{flex:1;max-width:200px}
+.hk-hud{display:flex;align-items:center;gap:.8rem;padding:.3rem 1rem}.hk-tm{flex:1;height:12px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden}.hk-tm i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#3df5a0,#ffc94a,#ff4a5a)}.hk-sc{font-weight:800;white-space:nowrap}.hk-sc b{color:var(--gold)}
+.sum{margin:.6rem 0;padding:.6rem .7rem;border:1.5px solid rgba(39,232,255,.35);border-radius:14px;background:rgba(255,255,255,.05)}
+.sum-h{font-weight:800;color:var(--cyan);margin-bottom:.4rem}.sum-bar{height:10px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden}.sum-bar i{display:block;height:100%;background:linear-gradient(90deg,#3df5a0,#27e8ff)}
+.sum-t{margin:.4rem 0;font-size:.92rem}.sum-w{font-size:.85rem;color:var(--mut)}.sum-cs{display:flex;flex-wrap:wrap;gap:.35rem;margin:.3rem 0}
+.sm-c{display:inline-flex;align-items:baseline;gap:.3rem;padding:.2rem .55rem;border-radius:10px;background:rgba(232,69,60,.18);border:1px solid rgba(232,69,60,.5)}.sm-c b{font-size:1.2rem}.sm-c small{font-size:.72rem;color:var(--mut)}.sm-c i{font-style:normal;font-size:.75rem;color:#ff8a8a}
+.sum-a{margin:.4rem 0 0;font-size:.88rem;line-height:1.5;color:#e6ecff}
+.bd{list-style:none;margin:.3rem 0;padding:0}.bd li{display:grid;grid-template-columns:2.2rem auto 1fr auto;gap:.5rem;align-items:center;padding:.35rem .4rem;border-radius:10px}.bd li:nth-child(odd){background:rgba(255,255,255,.05)}.bd li.bd-me{background:rgba(255,201,74,.18);outline:1px solid var(--gold)}
+.bd b{color:var(--gold);font-size:1.05rem}.bd small{color:var(--mut);font-size:.75rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bd i{font-style:normal;color:var(--mut);font-size:.72rem}.bd-r{font-weight:800}
+.bd-card{padding:.7rem .8rem;margin-top:.8rem}.bd-h{font-weight:800;color:var(--gold);margin-bottom:.3rem}
+.card.ach{opacity:.78}.card.ach.ok{opacity:1;border-color:var(--gold)}.ach-i{width:52px;height:52px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;font-size:1.9rem;border-radius:14px;background:rgba(255,255,255,.08)}
+.ach-bar{height:7px;border-radius:99px;background:rgba(255,255,255,.12);margin:.35rem 0;overflow:hidden}.ach-bar i{display:block;height:100%;background:linear-gradient(90deg,#ffc94a,#ff8a3a)}.ach-rw{color:var(--gold)!important}
+.ach-pop{position:fixed;left:50%;top:calc(.8rem + env(safe-area-inset-top));transform:translateX(-50%);z-index:9999;display:flex;gap:.7rem;align-items:center;max-width:min(92%,420px);padding:.6rem .9rem;border-radius:16px;background:rgba(8,12,48,.97);border:2px solid var(--gold);box-shadow:0 8px 30px rgba(0,0,0,.6),0 0 22px rgba(255,201,74,.35);animation:achIn .4s ease-out;pointer-events:none;transition:opacity .5s,transform .5s}
+.ach-pop.out{opacity:0;transform:translate(-50%,-14px)}.ach-pop small{display:block;color:var(--cyan);font-size:.72rem;font-weight:800}.ach-pop b{display:block}.ach-pop span{font-size:.8rem;color:var(--gold)}.ach-ic{font-size:2rem}
+@keyframes achIn{from{opacity:0;transform:translate(-50%,-20px)}to{opacity:1;transform:translate(-50%,0)}}
+.lmenu.g9{grid-template-columns:repeat(6,1fr)}.lmenu.g9 .mi{grid-column:span 2}
+@media (min-width:900px) and (orientation:landscape) and (min-height:520px){.lobby .lmenu.g9{grid-column:2;grid-row:2;align-self:center;grid-template-columns:repeat(2,1fr);max-width:none;margin:0;padding:.6rem 2rem 1rem .6rem}.lobby .lmenu.g9 .mi{grid-column:auto}}
 </style>
 </head>
 <body>
@@ -1380,7 +1411,7 @@ function persist(){
  try{localStorage.setItem(SAVE_KEY,JSON.stringify(DB));}
  catch(e){if(!storageWarned){storageWarned=true;setTimeout(()=>toast('Penyimpanan peramban tidak tersedia: progres hanya tersimpan selama sesi ini.',4000),300);}}}
 function addCoins(n){const g=G();if(g){g.coins+=n;persist();}}
-const levelOpen=n=>n===1||(n===10?!!(G()&&G().prog[3]&&G().prog[3].boss>0):(G()&&G().prog[n-1]&&G().prog[n-1].boss>0));
+const levelOpen=n=>n===1||(n===11?!!(G()&&G().prog[2]&&G().prog[2].boss>0):n===10?!!(G()&&G().prog[3]&&G().prog[3].boss>0):(G()&&G().prog[n-1]&&G().prog[n-1].boss>0));
 const unlockedBy=k=>!k||(G()&&({boss1:G().prog[1].boss,boss2:G().prog[2].boss,boss3:G().prog[3].boss,boss4:G().prog[4].boss,boss5:G().prog[5].boss,boss6:G().prog[6].boss,boss7:G().prog[7].boss,boss8:G().prog[8].boss,final:(G().rewarded||{}).final?1:0}[k]>0));
 const hasPlane=id=>G().planes.includes(id), hasPilot=id=>G().pilots.includes(id);
 /* ===== KARAKTER RAHASIA: Hatsune Miku (desain v1) =====
@@ -1797,6 +1828,11 @@ else if(H==='x_acak')front=`<path d="M36,88 L28,94 L31,80 L24,72 L31,64 L26,52 L
  if(O==='x_kenshin'){
   torso=`<path d="M16,160 C16,124 34,106 60,106 C86,106 104,124 104,160Z" fill="#6a7690"/><path d="M16,160 C16,134 22,118 34,110 L44,114 L38,160Z" fill="#59647c"/><path d="M104,160 C104,134 98,118 86,110 L76,114 L82,160Z" fill="#59647c"/>`;
   post=`<path d="M78,106 L90,110 L44,160 L28,160Z" fill="#2f6fe8" stroke="#1a3f94" stroke-width="1.4"/><path d="M38,108 H82 L88,150 Q60,158 32,150Z" fill="#c8d0dc" stroke="#5a6478" stroke-width="1.6"/><path d="M60,110 V154 M36,124 H84 M34,138 H86" stroke="#7a8498" stroke-width="1.4"/><path d="M38,108 H82" stroke="#e8b838" stroke-width="2.2"/><g fill="#e8b838"><circle cx="42" cy="124" r="1.6"/><circle cx="78" cy="124" r="1.6"/><circle cx="40" cy="138" r="1.6"/><circle cx="80" cy="138" r="1.6"/></g><circle cx="60" cy="131" r="6" fill="#e8b838" stroke="#a8741a" stroke-width="1.2"/><path d="M57,131 h6 M60,128 v6" stroke="#a8741a" stroke-width="1.2"/><path d="M14,126 C12,108 26,100 42,106 L46,124 C34,118 24,122 14,126Z" fill="#8f9ab0" stroke="#4a5468" stroke-width="1.6"/><path d="M16,134 C22,128 36,130 44,128" stroke="#4a5468" stroke-width="1.4" fill="none"/><path d="M13,118 C12,108 22,102 34,104" stroke="#e8b838" stroke-width="2" fill="none"/><path d="M106,126 C108,108 94,100 78,106 L74,124 C86,118 96,122 106,126Z" fill="#8f9ab0" stroke="#4a5468" stroke-width="1.6"/><path d="M104,134 C98,128 84,130 76,128" stroke="#4a5468" stroke-width="1.4" fill="none"/><path d="M107,118 C108,108 98,102 86,104" stroke="#e8b838" stroke-width="2" fill="none"/><path d="M30,150 H90 V160 H30Z" fill="#aab4c4" stroke="#5a6478" stroke-width="1.4"/><path d="M42,150 V160 M54,150 V160 M66,150 V160 M78,150 V160" stroke="#5a6478" stroke-width="1.2"/><path d="M44,104 C50,114 70,114 76,104 L76,110 C70,120 50,120 44,110Z" fill="#aab4c4" stroke="#5a6478" stroke-width="1.4"/>`;}
+ if(O==='x_hokusai'){
+  const wv=[];for(let r=0;r<5;r++)for(let q=0;q<6;q++){const x=18+q*16+(r%2?8:0),y=124+r*7;wv.push(`M${x-7},${y} a7,7 0 0 1 14,0 M${x-4},${y} a4,4 0 0 1 8,0`);}
+  pre=`<path d="M84,112 L104,94 L112,118 L98,134Z" fill="#e3b341" stroke="#a8741a" stroke-width="1.2"/><path d="M90,114 L102,102 M94,122 L106,112" stroke="#a8741a" stroke-width=".9"/>`;
+  torso=`<clipPath id="hkBody"><path d="M10,160 C10,126 32,106 60,106 C88,106 110,126 110,160Z"/></clipPath><path d="M10,160 C10,126 32,106 60,106 C88,106 110,126 110,160Z" fill="${oc}"/><g clip-path="url(#hkBody)"><path d="${wv.join(' ')}" stroke="#ffffff" stroke-opacity=".2" stroke-width=".9" fill="none"/><path d="M10,142 C30,134 50,148 70,138 C90,130 100,138 110,136 L110,160 L10,160Z" fill="#b8222e"/><ellipse cx="56" cy="156" rx="22" ry="18" fill="#efe8e6"/><path d="M24,148 l4,-2 -1,3 M34,142 l4,-2 -1,3 M82,146 l4,-2 -1,3 M92,152 l4,-2 -1,3" stroke="#fff" stroke-width="1.4" fill="none"/></g><path d="M10,160 C10,134 20,118 34,110 L44,114 L36,160Z" fill="#000" opacity=".12"/><path d="M110,160 C110,134 100,118 86,110 L76,114 L84,160Z" fill="#000" opacity=".12"/>`;
+  post=`<ellipse cx="60" cy="106" rx="21" ry="7" fill="#2a2236" stroke="#4a3f5e"/><path d="M40,108 C34,116 34,132 38,142 L45,140 C42,130 43,118 47,111Z M80,108 C86,116 86,132 82,142 L75,140 C78,130 77,118 73,111Z" fill="#2fb8c2" stroke="#1a7a84" stroke-width="1"/><rect x="34" y="122" width="52" height="15" rx="3" fill="#c4202e" stroke="#6b0f18" stroke-width="1.2"/><rect x="34" y="127" width="52" height="3" fill="#e0a42a"/>${[[48,126,1.3],[72,128,1],[60,123,.8]].map(([x,y,sc2])=>`<g transform="translate(${x} ${y}) scale(${sc2})">${[0,72,144,216,288].map(a=>`<ellipse cx="0" cy="-7" rx="5.4" ry="7.2" fill="#c4202e" stroke="#6b0f18" stroke-width=".8" transform="rotate(${a})"/>`).join('')}<circle r="3" fill="#e8e2d4" stroke="#6b0f18" stroke-width=".6"/></g>`).join('')}<path d="M14,118 C4,132 6,152 12,160 L28,160 L30,126Z M106,118 C116,132 114,152 108,160 L92,160 L90,126Z" fill="${ocD}" stroke="#1a1530" stroke-width="1"/>`;}
  if(O==='x_rin'){
   let st='';[114,124,134,144,154].forEach(y=>{st+=`<path d="M17,${y} H103 V${y+4.5} H17Z"/>`;});
   torso=`<clipPath id="rinBody"><path d="M16,160 C16,124 34,106 60,106 C86,106 104,124 104,160Z"/></clipPath><path d="M16,160 C16,124 34,106 60,106 C86,106 104,124 104,160Z" fill="#f4f6fb"/><g fill="#1f3a78" clip-path="url(#rinBody)">${st}</g><path d="M16,160 C16,134 22,118 34,110 L44,114 L38,160Z" fill="#000" opacity=".1"/><path d="M104,160 C104,134 98,118 86,110 L76,114 L82,160Z" fill="#000" opacity=".1"/>`;
@@ -1852,6 +1888,9 @@ else if(H==='x_acak')front=`<path d="M36,88 L28,94 L31,80 L24,72 L31,64 L26,52 L
  let top='';
  if(has('topi')){const tc=c.npcCap||'#e8453c';top+=`<path d="M35,50 C33,18 87,18 85,50Z" fill="${tc}"/><path d="M32,50 C50,58 72,58 92,50 C84,45 40,45 32,50Z" fill="${shade(tc,.25)}"/><circle cx="60" cy="22" r="2.6" fill="#fff"/>`;}
  if(has('x_press')){const tc='#4c5a46';top+=`<path d="M33,52 C30,28 48,18 64,20 C80,22 92,34 87,52 C78,46 42,46 33,52Z" fill="${tc}"/><path d="M62,20 L60,46 M48,26 C52,34 54,40 56,46 M76,24 C74,32 72,40 70,46" stroke="${shade(tc,.3)}" stroke-width="1.2" fill="none"/><circle cx="64" cy="20" r="2.2" fill="${shade(tc,.3)}"/><path d="M30,52 C46,62 76,62 92,52 C90,46 82,45 60,47 C40,47 32,47 30,52Z" fill="${shade(tc,.35)}"/><g transform="rotate(10 73 40)"><rect x="66" y="35" width="14" height="9" rx="1" fill="#fff"/><path d="M68,38 h9 M68,41 h6" stroke="#e8453c" stroke-width="1.3"/></g>`;}
+ if(has('x_kanzashi')){const fl=(x,y,sc2,c1,c2)=>`<g transform="translate(${x} ${y}) scale(${sc2})">${[0,72,144,216,288].map(a=>`<ellipse cx="0" cy="-7" rx="5.6" ry="7.5" fill="${c1}" stroke="${c2}" stroke-width=".8" transform="rotate(${a})"/>`).join('')}<circle r="3.2" fill="#e8e2d4" stroke="${c2}" stroke-width=".6"/><circle r="1.1" fill="#b98a3a"/></g>`;
+ top+=fl(38,27,1.25,'#c4202e','#6b0f18')+fl(82,27,1.25,'#c4202e','#6b0f18')+fl(93,38,.85,'#2d2a46','#15131f')+fl(27,38,.8,'#2d2a46','#15131f')+`<circle cx="98" cy="46" r="2.2" fill="#d8302a"/><circle cx="22" cy="46" r="2.2" fill="#d8302a"/><path d="M60,14 L66,2 M62,16 L74,6" stroke="#e3b341" stroke-width="1.4" stroke-linecap="round"/>`;}
+ if(has('x_fude'))back+=`<g transform="rotate(-9 108 60)"><rect x="104" y="-14" width="7" height="100" rx="3" fill="#1d1a2b" stroke="#000" stroke-width=".6"/><rect x="104" y="30" width="7" height="9" fill="#b8222e"/><rect x="103" y="58" width="9" height="4" fill="#b8222e"/><path d="M103,86 C98,96 99,112 107.5,124 C116,112 117,96 112,86Z" fill="#241f3a" stroke="#000" stroke-width=".6"/><circle cx="107.5" cy="102" r="4" fill="#b8222e"/><path d="M107.5,124 C100,136 98,150 100,162 C108,156 112,142 111,128Z" fill="#e9e5ee" stroke="#9aa3bd" stroke-width=".6"/><path d="M104,150 C102,156 102,160 104,162 L108,162 C110,158 110,154 109,150Z" fill="#15131f"/></g>`;
  if(has('x_jerami'))top+=`<ellipse cx="60" cy="46" rx="50" ry="11" fill="#e8c872" stroke="#b58c3a" stroke-width="1.6"/><path d="M36,46 C34,20 86,20 84,46Z" fill="#f2d98c" stroke="#b58c3a" stroke-width="1.4"/><path d="M36,46 C50,52 70,52 84,46 L84,38 C70,43 50,43 36,38Z" fill="#d8302a"/><path d="M16,46 C30,56 90,56 104,46 M42,28 C48,24 72,24 78,28 M38,35 H82" stroke="#b58c3a" stroke-width="1" fill="none" opacity=".6"/><path d="M38,52 C34,70 38,84 46,92" stroke="#8a5a2a" stroke-width="1.4" fill="none"/>`;
  if(has('x_goggles'))top+=`<path d="M32,46 Q60,36 88,46" stroke="#5a3a22" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="47" cy="39" r="9" fill="#c89a3a" stroke="#6a4a1a" stroke-width="2"/><circle cx="73" cy="39" r="9" fill="#c89a3a" stroke="#6a4a1a" stroke-width="2"/><circle cx="47" cy="39" r="6" fill="#7fd0e8" fill-opacity=".85" stroke="#6a4a1a" stroke-width="1"/><circle cx="73" cy="39" r="6" fill="#7fd0e8" fill-opacity=".85" stroke="#6a4a1a" stroke-width="1"/><path d="M44,36 q3,-3 6,-1 M70,36 q3,-3 6,-1" stroke="#fff" stroke-width="1.2" fill="none"/><path d="M56,39 h8" stroke="#6a4a1a" stroke-width="3"/><circle cx="38" cy="34" r="1.4" fill="#ffd96a"/><circle cx="82" cy="34" r="1.4" fill="#ffd96a"/>`;
  if(has('goggles'))top+=`<path d="M33,45 Q60,35 87,45" stroke="#3b2f2a" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="50" cy="38" r="8" fill="#27e8ff" fill-opacity=".8" stroke="#ffc94a" stroke-width="2.4"/><circle cx="70" cy="38" r="8" fill="#27e8ff" fill-opacity=".8" stroke="#ffc94a" stroke-width="2.4"/><path d="M45,35 q3,-3 6,-1" stroke="#fff" stroke-width="1.4" fill="none"/><path d="M65,35 q3,-3 6,-1" stroke="#fff" stroke-width="1.4" fill="none"/>`;
@@ -2550,16 +2589,17 @@ SC.creator={enter(root,a){
    <div class="tabs" id="crTabs">${TABS.map(t=>`<button class="tab" data-t="${t[0]}">${t[1]}</button>`).join('')}</div><div class="opts" id="crOpts"></div></div></div>
   <div class="cr-foot"><button class="btn gold" id="crOk">${isNew?'Mulai Petualangan ▶':'Simpan ✓'}</button></div></div>`;
  Snd.bgm('lobby');
+ const achLock=it=>it&&it.ach&&(isNew||!(G().ach&&G().ach[it.ach]));
  const price=(kind,id)=>{const it=(CUSTOM[kind]||[]).find(x=>x.id===id);return it&&it.cost?it.cost:0;};
  const draw=()=>{
   $('#crAv').innerHTML=renderAvatar(d);$('#crCoins').innerHTML=coinsHTML(wallet.coins);
   $$('.gen button').forEach(b=>b.classList.toggle('on',b.dataset.g===d.gender));
   $$('#crTabs .tab').forEach(b=>b.classList.toggle('on',b.dataset.t===tab));
   let h='';
-  if(tab==='hair'||tab==='outfit')h=CUSTOM[tab].map(it=>{const k=tab+':'+it.id,lock=it.cost&&!owned(k),sel=d[tab]===it.id;
-   return`<button class="opt${sel?' sel':''}" data-k="${tab}" data-id="${it.id}"><div class="th">${renderAvatar(Object.assign({},d,{[tab]:it.id}),{crop:tab==='hair'?'head':'bust'})}</div><span>${it.n}</span>${lock?`<em>🔒 ${it.cost}<i class="cn"></i></em>`:''}</button>`;}).join('');
-  else if(tab==='acc')h=CUSTOM.acc.map(it=>{const k='acc:'+it.id,lock=it.cost&&!owned(k),sel=d.acc.includes(it.id);
-   return`<button class="opt chipo${sel?' sel':''}" data-k="acc" data-id="${it.id}"><span>${it.n}</span>${lock?`<em>🔒 ${it.cost}<i class="cn"></i></em>`:(sel?'<em>✓</em>':'')}</button>`;}).join('');
+  if(tab==='hair'||tab==='outfit')h=CUSTOM[tab].map(it=>{const k=tab+':'+it.id,lock=it.cost&&!owned(k),al=achLock(it),sel=d[tab]===it.id;
+   return`<button class="opt${sel?' sel':''}" data-k="${tab}" data-id="${it.id}"><div class="th">${renderAvatar(Object.assign({},d,{[tab]:it.id}),{crop:tab==='hair'?'head':'bust'})}</div><span>${it.n}</span>${lock?`<em>🔒 ${it.cost}<i class="cn"></i></em>`:al?'<em>🏅</em>':''}</button>`;}).join('');
+  else if(tab==='acc')h=CUSTOM.acc.map(it=>{const k='acc:'+it.id,lock=it.cost&&!owned(k),al=achLock(it),sel=d.acc.includes(it.id);
+   return`<button class="opt chipo${sel?' sel':''}" data-k="acc" data-id="${it.id}"><span>${it.n}</span>${lock?`<em>🔒 ${it.cost}<i class="cn"></i></em>`:(al?'<em>🏅</em>':(sel?'<em>✓</em>':''))}</button>`;}).join('');
   else h=CUSTOM[tab].map(c=>`<button class="sw-c${d[tab]===c?' sel':''}" data-k="${tab}" data-c="${c}" style="background:${c}" aria-label="${c}"></button>`).join('');
   $('#crOpts').innerHTML=h;};
  const apply=(kind,id)=>{touched=true;if(kind==='acc'){const i=d.acc.indexOf(id);if(i>=0)d.acc.splice(i,1);else d.acc.push(id);}else d[kind]=id;draw();};
@@ -2570,6 +2610,7 @@ SC.creator={enter(root,a){
   const c=e.target.closest('.sw-c');if(c){touched=true;d[c.dataset.k]=c.dataset.c;draw();return;}
   const o=e.target.closest('.opt');
   if(o){const kind=o.dataset.k,id=o.dataset.id,key=kind+':'+id,cost=price(kind,id);
+   const itx=(CUSTOM[kind]||[]).find(x=>x.id===id);if(achLock(itx)){const A=ACH.find(x=>x.id===itx.ach);toast('🏅 Pencapaian: '+(A?A.n+'. '+A.d:''),3600);return;}
    if(cost&&!owned(key)){
     ask(`Buka <b>${esc((CUSTOM[kind].find(x=>x.id===id)||{}).n)}</b> seharga ${cost} koin? (Koinmu: ${wallet.coins})`,'Buka',()=>{
      if(wallet.coins<cost){toast('Koin belum cukup. Kumpulkan dari misi dan boss!');return;}
@@ -2595,19 +2636,19 @@ SC.guide={enter(root){
 /* ---------- LOBBY (Hangar Akademi) ---------- */
 SC.lobby={enter(root){
  persist();const g=G(),p=g.player;
- const M=[['map','🗺','Peta Dunia'],['cust','🎨','Kustomisasi'],['garage','🛠','Garasi'],['shop','🛒','Toko'],['dex','📖','Kanjidex'],['album','🎴','Album Budaya'],['gallery','👥','Galeri Karakter'],['set','⚙','Pengaturan']];
+ const M=[['map','🗺','Peta Dunia'],['cust','🎨','Kustomisasi'],['garage','🛠','Garasi'],['shop','🛒','Toko'],['dex','📖','Kanjidex'],['album','🎴','Album Budaya'],['gallery','👥','Galeri Karakter'],['ach','🏅','Pencapaian'],['set','⚙','Pengaturan']];
  root.innerHTML=`<div class="scr lobby">${hangarBG()}
   <div class="bar"><div class="who"><div class="who-av">${renderAvatar(pilotCfg(g.pilot),{crop:'head'})}</div><div><b>${esc(p.name)}</b><small>Murid Akademi Kazakiri</small></div></div>${coinsHTML(g.coins)}</div>
   <div class="stage"><div class="kz" id="kz"><div class="bub" id="kzb" hidden></div>${portrait('kazama',{crop:'bust'})}</div>
    <div class="me">${renderAvatar(pilotCfg(g.pilot))}</div><div class="padplane">${planeSVG(g.plane,true)}</div></div>
-  <div class="lmenu g8">${M.map((m,i)=>`<button class="mi${i===0?' main':''}" data-m="${m[0]}"><span>${m[1]}</span>${m[2]}</button>`).join('')}</div>
+  <div class="lmenu g9">${M.map((m,i)=>`<button class="mi${i===0?' main':''}" data-m="${m[0]}"><span>${m[1]}</span>${m[2]}</button>`).join('')}</div>
   <button class="btn ghost sm lback" data-go="title">⏏ Judul</button></div>`;
  Snd.bgm('lobby');
  let tip=0;
  root.addEventListener('click',e=>{
   const m=e.target.closest('[data-m]');
   if(m){const a=m.dataset.m;if(a==='map')Scenes.go('world',{mode:'map'});else if(a==='cust')Scenes.go('creator',{mode:'edit'});else if(a==='garage')Scenes.go('garage');else if(a==='shop')Scenes.go('shop');
-   else if(a==='dex')Scenes.go('dex');else if(a==='album')Scenes.go('album');else if(a==='gallery')Scenes.go('gallery');else openSettings(false);return;}
+   else if(a==='dex')Scenes.go('dex');else if(a==='album')Scenes.go('album');else if(a==='gallery')Scenes.go('gallery');else if(a==='ach')Scenes.go('ach');else openSettings(false);return;}
   if(e.target.closest('#kz')){
    if(giveCulture('l1_ojigi')){Snd.sfx('unlock');Dialog.play(LINES.kazamaTap1,null);}
    else{const b=$('#kzb');b.textContent=LINES.kazamaTips[tip++%LINES.kazamaTips.length];b.hidden=false;Snd.sfx('blip',NPC.kazama.voice);clearTimeout(b._t);b._t=setTimeout(()=>b.hidden=true,4200);}}
@@ -3232,14 +3273,14 @@ function Runner(mode){return{
    const desk=w>=1100&&w>h*1.2&&h>=520;root.querySelector('.mis').classList.toggle('desk',desk);
    PY=desk?Math.min(h*.82,h-175):h*.82;S.py=PY;S.px=laneX(S.lane,w);};
   const finish=()=>{
-   const st=starsFor(S.fuel);g.prog[lv][mode]=Math.max(g.prog[lv][mode]||0,st);persist();Snd.sfx('win');
-   const m=modal(`<h2 class="mdl-h">🎉 Misi selesai!</h2><div class="res-st">${'★'.repeat(st)}${'☆'.repeat(3-st)}</div><p class="mdl-msg c">Benar <b>${S.right}/10</b> · Bahan bakar tersisa <b>${S.fuel}</b> · Koin didapat <b>+${S.coins}</b></p>
+   Sess.done();const st=starsFor(S.fuel);g.prog[lv][mode]=Math.max(g.prog[lv][mode]||0,st);persist();Snd.sfx('win');
+   const m=modal(`<h2 class="mdl-h">🎉 Misi selesai!</h2><div class="res-st">${'★'.repeat(st)}${'☆'.repeat(3-st)}</div><p class="mdl-msg c">Benar <b>${S.right}/10</b> · Bahan bakar tersisa <b>${S.fuel}</b> · Koin didapat <b>+${S.coins}</b></p>${Sess.html()}
     <div class="mdl-col"><button class="btn gold" data-a="n">Lanjut ▶</button><button class="btn" data-a="r">↻ Ulangi Misi</button><button class="btn ghost" data-a="h">Kembali ke Pulau</button></div>`,{noClose:true});
    m.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;m.close();
     if(b.dataset.a==='n')Flow.start(lv,mode==='m1'?'m2':'boss');else if(b.dataset.a==='r')Scenes.go(mode,{lv});else Scenes.go('hub',{lv});});};
   const fail=()=>{
    Snd.sfx('bad');
-   const m=modal(`<h2 class="mdl-h">📖 Mari belajar lagi</h2><p class="mdl-msg">Bahan bakar habis, tidak apa-apa! Mengulang itu bagian dari belajar.</p>
+   const m=modal(`<h2 class="mdl-h">📖 Mari belajar lagi</h2><p class="mdl-msg">Bahan bakar habis, tidak apa-apa! Mengulang itu bagian dari belajar.</p>${Sess.html()}
     <div class="mdl-col"><button class="btn gold" data-a="r">↻ Ulangi Misi</button><button class="btn" data-a="t">📚 Kembali ke Pelatihan Awal</button><button class="btn ghost" data-a="h">Kembali ke Pulau</button></div>`,{noClose:true});
    m.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;m.close();
     if(b.dataset.a==='r')Scenes.go(mode,{lv});else if(b.dataset.a==='t')Scenes.go('train',{lv});else Scenes.go('hub',{lv});});};
@@ -3380,7 +3421,7 @@ SC.boss={enter(root,a){
  const resize=()=>{dpr=Math.min(window.devicePixelRatio||1,1.5);w=Math.max(1,root.clientWidth);h=Math.max(1,root.clientHeight);cv.width=w*dpr;cv.height=h*dpr;layers=CityBG.bake(cv.width,cv.height,lv);
   const z=zone();if(!S.x){S.x=w/2;S.y=(z.pTop+z.pBot)/2;}};
  const fail=()=>{S.busy=true;Snd.sfx('bad');
-  const m=modal(`<h2 class="mdl-h">📖 Mari belajar lagi</h2><p class="mdl-msg">Bahan bakar habis. Jangan menyerah, ${esc(g.player.name)}!</p><div class="mdl-col"><button class="btn gold" data-a="r">↻ Ulangi Boss</button><button class="btn" data-a="t">📚 Kembali ke Pelatihan Awal</button><button class="btn ghost" data-a="h">Kembali ke Pulau</button></div>`,{noClose:true});
+  const m=modal(`<h2 class="mdl-h">📖 Mari belajar lagi</h2><p class="mdl-msg">Bahan bakar habis. Jangan menyerah, ${esc(g.player.name)}!</p>${Sess.html()}<div class="mdl-col"><button class="btn gold" data-a="r">↻ Ulangi Boss</button><button class="btn" data-a="t">📚 Kembali ke Pelatihan Awal</button><button class="btn ghost" data-a="h">Kembali ke Pulau</button></div>`,{noClose:true});
   m.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;m.close();if(b.dataset.a==='r')Scenes.go('boss',{lv});else if(b.dataset.a==='t')Scenes.go('train',{lv});else Scenes.go('hub',{lv});});};
  const win=()=>{S.busy=true;const st=starsFor(S.fuel);g.prog[lv].boss=Math.max(g.prog[lv].boss||0,st);persist();Snd.sfx('win');say(B.say.end,2500);
   setTimeout(()=>Scenes.go('cut',{lv,lines:CUT[lv].bossWin.lines,card:CUT[lv].bossWin.card,bgm:'l'+lv,after:()=>Scenes.go('reward',{lv,stars:st})}),1500);};
@@ -3469,7 +3510,7 @@ SC.fboss={enter(root,a){
   const z=zone();if(!S.x){S.x=w/2;S.y=(z.pTop+z.pBot)/2;}};
  const banner=t=>{const bn=$('#bn');bn.textContent=t;bn.hidden=false;setTimeout(()=>bn.hidden=true,1800);};
  const fail=()=>{S.busy=true;Snd.sfx('bad');
-  const m=modal(`<h2 class="mdl-h">📖 Mari belajar lagi</h2><p class="mdl-msg">Bahan bakar habis. Hanya penjaga ini yang diulang, ${esc(g.player.name)}.</p><div class="mdl-col"><button class="btn gold" data-a="r">↻ Ulangi Penjaga ${st}</button><button class="btn" data-a="h">Kembali</button></div>`,{noClose:true});
+  const m=modal(`<h2 class="mdl-h">📖 Mari belajar lagi</h2><p class="mdl-msg">Bahan bakar habis. Hanya penjaga ini yang diulang, ${esc(g.player.name)}.</p>${Sess.html()}<div class="mdl-col"><button class="btn gold" data-a="r">↻ Ulangi Penjaga ${st}</button><button class="btn" data-a="h">Kembali</button></div>`,{noClose:true});
   m.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;m.close();if(b.dataset.a==='r')Scenes.go('fboss',{stage:st});else Scenes.go('fhub');});};
  const win=()=>{S.busy=true;const F=finG();F.s[st-1]=1;F.ff[st-1]=Math.max(F.ff[st-1]||0,S.fuel);persist();Snd.sfx('win');say(B.say.end,2500);bf.classList.add('dead');
   setTimeout(()=>{const c=CUT[9]['win'+st];Scenes.go('cut',{lv:9,lines:c.lines,card:c.card,bgm:'l9',after:()=>{if(st<3)Scenes.go('fhub');else Scenes.go('ftrace');}});},1700);};
@@ -3615,9 +3656,10 @@ SC.reward={enter(root,a){
    <div class="rc" style="--d:1.2s"><div class="rc-ic">${renderAvatar(NPC[L.pilot].av,{crop:'bust'})}</div><b>Pilot baru</b><span>${PL.nama}</span></div>
    <div class="rc" style="--d:1.6s"><div class="rc-coin"><i class="cn"></i></div><b>+10 koin</b></div>${cardHtml}</div>`
   :`<p class="note c">Hadiah level ini sudah kamu ambil. Bintangmu diperbarui jika lebih baik.</p>`}
-  <div class="rew-foot"><button class="btn gold" id="rwGo">Kembali ke Peta ▶</button></div></div></div>`;
+  ${Sess.html()}<div class="rew-foot"><button class="btn gold" id="rwGo">Kembali ke Peta ▶</button></div></div></div>`;
  Snd.sfx('reward');setTimeout(()=>Snd.sfx('unlock'),900);
  if(first&&lv===3)setTimeout(()=>toast('Mode baru terbuka: ∞ Arena Tsuru-sensei (pulau baru di peta)!',4200),2600);
+ if(first&&lv===2)setTimeout(()=>toast('Pulau baru terbuka: ✍ Dojo Hokusai (latihan urutan goresan)!',4200),2600);
   if(first&&LEVELS[lv]&&levelOpen(lv+1))setTimeout(()=>toast('Level '+(lv+1)+' terbuka! Kabut Munashi menghilang.',3600),2600);
  $('#rwGo').onclick=()=>{
   if(lv===8&&!g.rewarded.end){g.rewarded.end=true;persist();
@@ -4207,7 +4249,7 @@ function renderTsuruTrue(){
 renderBoss=(o=>id=>id==='tsurutrue'?renderTsuruTrue():o(id))(renderBoss);
 
 /* ---------- transisi mendarat (per tempat) ---------- */
-const LFC={0:['#2a3a8a','🏠'],1:['#1b2570','🌆'],2:['#1f6b55','🌿'],3:['#5a3b52','🏮'],9:['#6a3aa0','🌌'],10:['#6a5acd','🌙']};
+const LFC={0:['#2a3a8a','🏠'],1:['#1b2570','🌆'],2:['#1f6b55','🌿'],3:['#5a3b52','🏮'],9:['#6a3aa0','🌌'],10:['#6a5acd','🌙'],11:['#7a1f3a','🖌']};
 const LandFX={busy:false,arrive:false,
  go(I,done){
   if(this.busy)return;this.busy=true;Loop.paused=true;Snd.engine(0);Snd.sfx('unlock');
@@ -4234,6 +4276,7 @@ SC.endhub={enter(root){
   <div class="hub-list"><div class="panel en-card"><div class="en-fig">${renderTsuru()}</div>
   <p>Soal tanpa henti dari <b>${n}</b> kanji yang sudah terbuka di Kanjidex (bertambah otomatis saat kamu membuka kanji baru). Tembak gerbang yang benar untuk mengumpulkan koin; makin panjang kombo, makin banyak koin. Tiap 12 jawaban benar, Tsuru-sensei menampakkan wujud aslinya untuk mengujimu.</p>
   <div class="tr-rows"><i>Rekor jawaban benar:</i> <b>${E.best}</b><br><i>Kombo terbaik:</i> <b>${E.combo}</b><br><i>Tsuru-sensei dikalahkan:</i> <b>${E.boss}×</b><br><i>Hadiah bos:</i> ${has?'✅ Tsuru Gekkō dimiliki':'🌙 Pesawat Tsuru Gekkō'}</div></div>
+  ${Board.html('end',5)}
   <button class="btn gold" id="enGo" style="width:100%;margin-top:.8rem">▶ Mulai Endless</button></div></div>`;
  $('.topbar [data-go]',root).removeAttribute('data-go');
  $('.topbar .btn',root).onclick=()=>Scenes.go('world',{mode:'map',from:ISLANDS.findIndex(i=>i.id===10)});
@@ -4251,7 +4294,7 @@ SC.endless={enter(root){
  Snd.bgm('l3');
  const cv=$('#mc'),ctx=cv.getContext('2d'),joy=$('#joy'),knob=$('.joy-k',joy),bf=$('#bf');let w=0,h=0,dpr=1,layers=[];
  const jv={x:0,y:0},keys={};let jid=null,jcx=0,jcy=0;
- this.rec=()=>{if(S.rec||(!S.n&&!S.coins))return;S.rec=true;E.runs++;E.best=Math.max(E.best,S.n);E.combo=Math.max(E.combo,S.bestC);E.coins+=S.coins;persist();};
+ this.rec=()=>{if(S.rec||(!S.n&&!S.coins))return;S.rec=true;E.runs++;E.best=Math.max(E.best,S.n);E.combo=Math.max(E.combo,S.bestC);E.coins+=S.coins;S.score=S.n*10+S.bestC*15+(S.bw||0)*150;E.score=Math.max(E.score||0,S.score);S.rank=Board.add('end',{s:S.score,n:S.n,c:S.bestC});persist();};
  const hud=()=>{const bs=S.ph==='boss',hp=$('#hp');$('#fuel').innerHTML=fuelHTML(S.fuel,5);$('#mCoins').innerHTML='<i class="cn"></i> <b>'+g.coins+'</b>';
   hp.classList.toggle('pg',!bs);$('#bnm').textContent=bs?B.nama:`Kombo ×${S.combo} · Benar ${S.n} · Bos ${Math.max(0,S.nb-S.n)} lagi`;
   const N=bs?B.hp:S.span,on=bs?S.hp:Math.max(0,S.span-(S.nb-S.n));hp.innerHTML=Array.from({length:N},(_,i)=>`<i class="${i<on?'on':''}"></i>`).join('');};
@@ -4265,12 +4308,12 @@ SC.endless={enter(root){
   const z=zone();if(!S.x){S.x=w/2;S.y=(z.pTop+z.pBot)/2;}};
  const newQ=()=>{const q=S.q=endQ(S.prev);S.prev=q.k.k;markAsked(q);S.tg=q.opts.map((o,i)=>({k:o,i,ph:i*2.1}));$('#qp').innerHTML=qPromptHTML(q,true);S.busy=false;S.arm=1;S.aim=0;S.bul=[];hud();};
  const over=()=>{S.busy=true;Snd.sfx('bad');const nb=S.n>E.best;this.rec();
-  const m=modal(`<h2 class="mdl-h">🌙 Bahan bakar habis</h2><p class="mdl-msg c">Jawaban benar: <b>${S.n}</b> · Kombo terbaik: <b>${S.bestC}</b><br>Koin didapat: <b>${S.coins}</b> <i class="cn"></i>${nb?'<br><b>Rekor baru!</b>':''}</p><div class="mdl-col"><button class="btn gold" data-a="r">↻ Main Lagi</button><button class="btn ghost" data-a="h">Kembali ke Arena</button></div>`,{noClose:true});
+  const m=modal(`<h2 class="mdl-h">🌙 Bahan bakar habis</h2><p class="mdl-msg c">Jawaban benar: <b>${S.n}</b> · Kombo terbaik: <b>${S.bestC}</b><br>Koin didapat: <b>${S.coins}</b> <i class="cn"></i>${nb?'<br><b>Rekor baru!</b>':''}<br>Skor: <b>${S.score||0}</b>${S.rank?` · Peringkat <b>#${S.rank}</b> 🏆`:''}</p>${Sess.html()}<div class="mdl-col"><button class="btn gold" data-a="r">↻ Main Lagi</button><button class="btn ghost" data-a="h">Kembali ke Arena</button></div>`,{noClose:true});
   m.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;m.close();Scenes.go(b.dataset.a==='r'?'endless':'endhub');});};
  const startBoss=()=>{S.ph='boss';S.hp=B.hp;S.p2=false;S.busy=true;bf.classList.remove('dead');bf.innerHTML=renderTsuruTrue();Snd.bgm('boss');Snd.sfx('unlock');banner('Ujian Sensei dimulai!');hud();
   const go=()=>{say(B.say.start,3600);setTimeout(newQ,900);};
   if(E.boss===0)setTimeout(()=>Dialog.play([{w:'tsurutrue',t:'Jangan tegang. Wujud ini hanya caraku menguji seberapa dalam kamu memahami kanji.'},{w:'tsurutrue',t:'Sensei tidak akan menjatuhkanmu. Kalau salah, kita bahas bersama. Ayo, mulai!'}],go),1200);else setTimeout(go,1300);};
- const win=()=>{S.busy=true;const first=!g.planes.includes('tsuruten'),bonus=first?60:30;E.boss++;g.coins+=bonus;S.coins+=bonus;if(first)g.planes.push('tsuruten');persist();hud();Snd.sfx('win');say(B.say.end,2500);bf.classList.add('dead');
+ const win=()=>{S.busy=true;const first=!g.planes.includes('tsuruten'),bonus=first?60:30;E.boss++;S.bw=(S.bw||0)+1;g.coins+=bonus;S.coins+=bonus;if(first)g.planes.push('tsuruten');persist();hud();Snd.sfx('win');say(B.say.end,2500);bf.classList.add('dead');
   setTimeout(()=>{Snd.sfx('reward');
    const m=modal(`<h2 class="mdl-h">🌙 Lulus ujian Tsuru-sensei!</h2>${first?`<div class="rc-ic">${planeSVG('tsuruten',true)}</div><p class="mdl-msg c"><b>Pesawat baru: Tsuru Gekkō</b><br>Boost khusus: bulan emas, bulu putih, dan pita merah-hitam.</p>`:''}<p class="mdl-msg c">+${bonus} koin bonus</p><div class="mdl-col">${first?'<button class="btn gold" data-a="eq">✈ Pakai Pesawat Ini</button>':''}<button class="btn${first?'':' gold'}" data-a="go">▶ Lanjut Endless</button><button class="btn ghost" data-a="end">Akhiri Run</button></div>`,{noClose:true});
    m.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a;
@@ -4341,7 +4384,7 @@ function mkIsland(kind){
  const rk=g.createLinearGradient(0,215,0,470);rk.addColorStop(0,'#4a3d7a');rk.addColorStop(1,'#120d33');
  g.fillStyle=rk;g.beginPath();g.moveTo(40,215);g.bezierCurveTo(60,300,150,330,200,400);g.lineTo(235,462);g.lineTo(262,420);g.lineTo(300,470);g.bezierCurveTo(340,360,450,310,480,215);g.closePath();g.fill();
  g.strokeStyle='rgba(39,232,255,.55)';g.lineWidth=2;g.beginPath();g.moveTo(120,260);g.lineTo(150,300);g.lineTo(190,330);g.moveTo(380,258);g.lineTo(350,305);g.lineTo(300,350);g.moveTo(235,300);g.lineTo(250,380);g.lineTo(262,420);g.stroke();
- const tc=[['#2a3a8a','#141a45'],['#26306f','#141a45'],['#1f6b55','#0e3a33'],['#5a3b52','#2c1a33'],['#3a4a7a','#1c2447'],['#2a5a8a','#12284a'],['#6a9ad0','#2a4a7a'],['#b88ad0','#4a3a7a'],['#8a5a2a','#2a1a10'],['#6a3aa0','#120a24'],['#c9b8ff','#3a2a6a']][kind];
+ const tc=[['#2a3a8a','#141a45'],['#26306f','#141a45'],['#1f6b55','#0e3a33'],['#5a3b52','#2c1a33'],['#3a4a7a','#1c2447'],['#2a5a8a','#12284a'],['#6a9ad0','#2a4a7a'],['#b88ad0','#4a3a7a'],['#8a5a2a','#2a1a10'],['#6a3aa0','#120a24'],['#c9b8ff','#3a2a6a'],['#6b2a45','#2a1230']][kind];
  const sf=g.createLinearGradient(0,150,0,280);sf.addColorStop(0,tc[0]);sf.addColorStop(1,tc[1]);
  g.fillStyle=sf;g.beginPath();g.ellipse(260,215,222,62,0,0,7);g.fill();g.strokeStyle='rgba(255,255,255,.2)';g.lineWidth=2;g.stroke();
  SCEN[kind](g);return ISL_SPR[kind]=c;}
@@ -4354,7 +4397,7 @@ function mkSprites(){
 
 /* ---- ambient per pulau (koordinat sprite) ---- */
 /* efek ringan per pulau (lebih minim dari pulau Level 9) */
-const AURA_C={0:'#9fe8ff',1:'#27e8ff',2:'#6be88a',3:'#ffc94a',4:'#9fb8ff',5:'#ff6a5a',6:'#ff4fd8',7:'#ffe27a',8:'#d6a640',10:'#ffd24a'};
+const AURA_C={0:'#9fe8ff',1:'#27e8ff',2:'#6be88a',3:'#ffc94a',4:'#9fb8ff',5:'#ff6a5a',6:'#ff4fd8',7:'#ffe27a',8:'#d6a640',10:'#ffd24a',11:'#ff7a9a'};
 function auraSoft(g,I,t,rm){const c=AURA_C[I.kind];if(!c)return;const p=rm?0:t,pl=rm?.5:.5+.5*Math.sin(t*1.3+I.id);
  g.save();g.globalCompositeOperation='lighter';
  g.globalAlpha=.3+.2*pl;const rg=g.createRadialGradient(260,215,30,260,215,360);rg.addColorStop(0,c);rg.addColorStop(.6,c+'55');rg.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=rg;g.fillRect(-120,-150,760,760);
@@ -4466,7 +4509,7 @@ SC.world={mode:'map',
    Snd.sfx('ok');
    if(I.id===0){LandFX.go(I,()=>Scenes.go('lobby'));return;}
    if(tut){W.land=true;Loop.paused=true;Snd.engine(0);$('.world').classList.add('quiet');Dialog.play(LINES.landed,()=>Guide.finish(true));return;}
-   LandFX.go(I,()=>{if(I.id===9)Scenes.go('fhub');else if(I.id===10)Scenes.go('endhub');else Scenes.go('hub',{lv:I.id});});};
+   LandFX.go(I,()=>{if(I.id===9)Scenes.go('fhub');else if(I.id===10)Scenes.go('endhub');else if(I.id===11)Scenes.go('dojo');else Scenes.go('hub',{lv:I.id});});};
   const kd=e=>{if(e.key==='Shift')W.boost=true;if(Dialog.on||Pause.open_)return;const k=e.key.toLowerCase();if(KM[k]){W.keys[KM[k]]=true;e.preventDefault();}
    if((k==='e'||k===' '||k==='enter')&&W.near){e.preventDefault();doLand();}};
   const ku=e=>{if(e.key==='Shift')W.boost=false;const k=e.key.toLowerCase();if(KM[k])W.keys[KM[k]]=false;};
@@ -4529,7 +4572,7 @@ SC.world={mode:'map',
     g.save();g.translate(I.x,I.y+bob);g.scale(I.s,I.s);g.translate(-260,-215);
     if(locked)g.globalAlpha=.6;if(I.id===9)aura9(g,t,rm);else if(!locked)auraSoft(g,I,t,rm);g.drawImage(ISL_SPR[I.kind],0,0,520,480);g.globalAlpha=1;ambient(g,I,t,rm);if(!locked)ambient2(g,I,t,rm);g.restore();
     /* papan nama */
-    const lab=I.id===0?'AKADEMI KAZAKIRI':I.id===10?(locked?'🔒 Arena Endless · Terkunci':'∞ '+I.nama):locked?`🔒 LV${I.id} · Terkunci`:`LV${I.id} · ${I.nama}`;
+    const lab=I.id===0?'AKADEMI KAZAKIRI':I.id===10?(locked?'🔒 Arena Endless · Terkunci':'∞ '+I.nama):I.id===11?(locked?'🔒 Dojo Hokusai · Terkunci':'✍ '+I.nama):locked?`🔒 LV${I.id} · Terkunci`:`LV${I.id} · ${I.nama}`;
     g.font='800 22px "Noto Sans JP",sans-serif';g.textAlign='center';const tw=g.measureText(lab).width+28,ly=I.y-215*I.s-34+bob;
     g.save();g.translate(I.x,ly);g.scale(ls,ls);g.translate(-I.x,-ly);
     rr(g,I.x-tw/2,ly-18,tw,32,10);g.fillStyle='rgba(8,12,48,.82)';g.fill();g.strokeStyle=locked?'#8a4fe0':'#27e8ff';g.lineWidth=2;g.stroke();g.fillStyle='#fff';g.fillText(lab,I.x,ly+6);g.restore();
@@ -4559,7 +4602,7 @@ SC.world={mode:'map',
    const mg=50*dpr;
    ISLANDS.forEach(I=>{
     if(tut&&!(W.step===2&&I.id===1))return;
-    arrow(g,I.x,I.y,w,h,mg,I.id===0?'#27e8ff':I.id===9?'#ff2a2a':(I.id>1&&!levelOpen(I.id)?'#8a8fb8':'#ffc94a'),I.id===0?'🏠':I.id===10?'∞':'LV'+I.id);
+    arrow(g,I.x,I.y,w,h,mg,I.id===0?'#27e8ff':I.id===9?'#ff2a2a':(I.id>1&&!levelOpen(I.id)?'#8a8fb8':'#ffc94a'),I.id===0?'🏠':I.id===10?'∞':I.id===11?'✍':'LV'+I.id);
    });
    if(tut&&W.step===1&&W.rings[W.ri])arrow(g,W.rings[W.ri].x,W.rings[W.ri].y,w,h,mg,'#ffc94a','');
    /* panah bantu dekat pesawat (tutorial) */
@@ -4577,6 +4620,257 @@ SC.world={mode:'map',
  },
  exit(){if(this.cleanup)this.cleanup();Snd.engine(0);const g=G();if(g&&this.mode==='map'){g.mapPos=[Math.round(W.x),Math.round(W.y)];persist();}}
 };
+
+
+/* =====================================================================
+   TAHAP 4: PULAU HOKUSAI (Dojo Goresan), Pencapaian, Ringkasan Misi, Papan Skor
+   Tokoh Katsushika Hokusai di sini adalah desain orisinal bergaya game ini
+   (motif ukiyo-e: gelombang besar, kuas raksasa, bunga merah), digambar dengan sistem avatar.
+   ===================================================================== */
+NPC.hokusai={nama:'Katsushika Hokusai',voice:[430,'triangle'],av:{gender:'f',skin:'#f6d5bd',hair:'odango',hairColor:'#2b2438',eye:'#6a5fd8',outfit:'x_hokusai',outfitColor:'#2c2748',acc:['x_kanzashi','x_fude']}};
+PILOTS.hokusai={nama:'Katsushika Hokusai',peran:'Pelukis goresan, guru Dojo',unlock:'ach',hint:'Pencapaian "Maestro Goresan": ★★★ pada 50 kanji di Dojo Hokusai'};
+CUSTOM.outfit.push({id:'x_hokusai',n:'Kimono Gelombang',ach:'a_hk25'});
+CUSTOM.acc.push({id:'x_kanzashi',n:'Hiasan Bunga Merah',ach:'a_hk10'},{id:'x_fude',n:'Kuas Raksasa',ach:'a_hk50'});
+PESAWAT.nami={nama:'Nami Fude',d:'Pesawat bersayap gelombang besar gaya ukiyo-e, seperti ombak berbuih yang disapu kuas.',unlock:'ach',hint:'Pencapaian "Ombak Kuas": ★★★ pada 15 kanji di Dojo Hokusai',tail:98};
+PESAWAT.amanogawa={nama:'Amanogawa Tenpyo',d:'Pesawat malam berhias Sungai Surgawi: sayap indigo bertabur bintang dan arus emas.',unlock:'ach',hint:'Pencapaian "Bintang Amanogawa": skor 1500 di Arena Tsuru-sensei',tail:98};
+PFX.nami={f1:'#4aa8ff',f2:'#ffffff',p:'snow'};PFX.amanogawa={f1:'#9fd8ff',f2:'#fff7c0',p:'star'};
+BFX.nami={c:['#4aa8ff','#e8f6ff'],k:'neon'};BFX.amanogawa={c:['#ffd24a','#9fd8ff'],k:'gold'};
+NEWPLANES.nami=fx=>{const w=m=>`<g${m?' transform="translate(100 0) scale(-1 1)"':''}><path d="M45,44 C30,38 12,44 4,64 C1,76 8,88 20,90 C14,80 18,70 28,66 C24,74 28,82 38,82 C45,78 47,62 45,44Z" fill="#2a5aa8" stroke="#10285a" stroke-width="1.4"/><path d="M8,66 C10,56 18,50 26,52 M14,74 C18,68 24,66 30,68" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="12" cy="58" r="1.6" fill="#fff"/><circle cx="20" cy="50" r="1.4" fill="#fff"/><circle cx="6" cy="70" r="1.3" fill="#fff"/></g>`;
+ return`${w(0)}${w(1)}<path d="M50,88 C40,98 32,102 30,114 C40,110 46,104 50,100 C54,104 60,110 70,114 C68,102 60,98 50,88Z" fill="#2a5aa8" stroke="#10285a" stroke-width="1.4"/><path d="M50,4 C62,10 66,36 62,62 C60,82 56,94 50,100 C44,94 40,82 38,62 C34,36 38,10 50,4Z" fill="#f4efe0" stroke="#10285a" stroke-width="1.6"/><path d="M39,60 C46,64 54,64 61,60 L60,70 C54,74 46,74 40,70Z" fill="#2a5aa8"/><path d="M42,72 C48,76 52,76 58,72" stroke="#fff" stroke-width="1.4" fill="none"/><circle ${fx?'class="tw" ':''}cx="50" cy="30" r="9" fill="#d8302a" stroke="#7c1220" stroke-width="1.4"/><ellipse cx="50" cy="48" rx="4.4" ry="6" fill="#10285a"/>`;};
+NEWPLANES.amanogawa=fx=>{const w=m=>`<g${m?' transform="translate(100 0) scale(-1 1)"':''}><path d="M45,44 C30,50 14,66 3,92 C24,84 36,80 45,82Z" fill="#141a4a" stroke="#ffd24a" stroke-width="1.4"/><path d="M8,88 C18,74 30,64 44,56" stroke="#9fd8ff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".75"/><g fill="#ffe27a"><circle cx="16" cy="78" r="1.5"/><circle cx="26" cy="68" r="1.2"/><circle cx="36" cy="62" r="1.5"/><circle cx="22" cy="84" r="1.1"/></g></g>`;
+ return`${w(0)}${w(1)}<path d="M50,88 C42,98 34,102 32,114 C42,110 48,104 50,100 C52,104 58,110 68,114 C66,102 58,98 50,88Z" fill="#141a4a" stroke="#ffd24a" stroke-width="1.2"/><path d="M50,4 C62,10 66,36 62,62 C60,82 56,94 50,100 C44,94 40,82 38,62 C34,36 38,10 50,4Z" fill="#e8ecff" stroke="#3a4a9a" stroke-width="1.6"/><path d="M44,30 C50,40 56,52 62,66 L58,68 C52,56 46,44 40,34Z" fill="#9fd8ff" opacity=".7"/><circle ${fx?'class="tw" ':''}cx="50" cy="22" r="8" fill="#ffd24a" stroke="#a8741a" stroke-width="1.4"/><path d="M50,15 l2,5 5,.4 -4,3.4 1.3,5 -4.3,-2.7 -4.3,2.7 1.3,-5 -4,-3.4 5,-.4Z" fill="#fff6c0"/><ellipse cx="50" cy="50" rx="4.4" ry="6" fill="#141a4a" stroke="#ffd24a" stroke-width="1"/>`;};
+
+/* ---------- RINGKASAN MISI (Sess) ---------- */
+const Sess={log:[],reset(){this.log=[];},add(k,ok){this.log.push({k:k.k,ok:!!ok});},
+ stat(){const n=this.log.length,r=this.log.filter(x=>x.ok).length,wrong={},right=new Set();
+  this.log.forEach(x=>{if(x.ok)right.add(x.k);else wrong[x.k]=(wrong[x.k]||0)+1;});
+  return{n,r,acc:n?Math.round(r/n*100):0,wrong,right};},
+ done(){const g=G(),s=this.stat(),st=g.stat||(g.stat={perfect:0,missions:0});st.missions++;if(s.n>=10&&s.r===s.n)st.perfect++;persist();},
+ html(){const s=this.stat();if(!s.n)return'';
+  const wk=Object.entries(s.wrong).sort((a,b)=>b[1]-a[1]).map(([k,c])=>({k:KANJI_BY[k],c})).filter(x=>x.k);
+  const good=[...s.right].filter(k=>!s.wrong[k]).length;
+  const chips=wk.slice(0,6).map(x=>`<span class="sm-c"><b>${x.k.k}</b><small>${esc(x.k.arti)}</small><i>×${x.c}</i></span>`).join('');
+  const adv=!wk.length?'Sempurna! Ingatanmu kuat. Tantang rekor skormu di Arena Tsuru-sensei.'
+   :s.acc>=70?'Bagus! Ulangi kanji di atas sekali lagi, lalu coba tulis urutan goresannya di Dojo Hokusai.'
+   :'Tidak apa-apa. Latih dulu kanji di atas lewat Kanjidex, lalu tulis goresannya di Dojo Hokusai agar bentuknya lebih mudah diingat.';
+  return`<div class="sum"><div class="sum-h">📋 Ringkasan Misi</div><div class="sum-bar"><i style="width:${s.acc}%"></i></div><div class="sum-t"><b>${s.r}/${s.n}</b> jawaban benar · akurasi <b>${s.acc}%</b>${good?` · <b>${good}</b> kanji lancar`:''}</div>${chips?`<div class="sum-w">Perlu diulang:</div><div class="sum-cs">${chips}</div>`:''}<p class="sum-a">${adv}</p></div>`;}};
+(function(){const _ra=recordAns;recordAns=function(k,ok){_ra(k,ok);try{Sess.add(k,ok);}catch(e){}};
+ const _go=Scenes.go;Scenes.go=function(name,args){if(name==='m1'||name==='m2'||name==='boss'||name==='fboss'||name==='endless')Sess.reset();return _go.call(this,name,args);};})();
+
+/* ---------- PAPAN SKOR LOKAL ---------- */
+const Board={arr(key){const g=G(),b=g.board||(g.board={});return b[key]||(b[key]=[]);},
+ add(key,e){const a=this.arr(key);e.d=Date.now();e.nm=(G().player&&G().player.name)||'Pilot';a.push(e);a.sort((x,y)=>y.s-x.s);if(a.length>10)a.length=10;return a.indexOf(e)+1;},
+ rows(key,n,mark){const a=this.arr(key).slice(0,n);if(!a.length)return'<p class="note c">Belum ada skor. Mainkan dulu untuk mencatat rekor pertamamu!</p>';
+  return`<ol class="bd">${a.map((e,i)=>`<li${e===mark?' class="bd-me"':''}><span class="bd-r">${['🥇','🥈','🥉'][i]||'#'+(i+1)}</span><b>${e.s}</b><small>${esc(e.nm||'Pilot')} · ${e.n} ${key==='hk'?'kanji':'benar'} · kombo ${e.c}</small><i>${new Date(e.d).toLocaleDateString('id-ID',{day:'numeric',month:'short'})}</i></li>`).join('')}</ol>`;},
+ html(key,n=5){return`<div class="panel bd-card"><div class="bd-h">🏆 Papan Skor Tertinggi</div>${this.rows(key,n)}<button class="btn ghost sm" data-board="${key}" style="margin-top:.4rem">Lihat 10 teratas</button></div>`;},
+ open(key){const m=modal(`<h2 class="mdl-h">🏆 Skor Tertinggi · ${key==='hk'?'Tantangan Urutan':'Arena Tsuru-sensei'}</h2>${this.rows(key,10)}<div class="mdl-btns"><button class="btn" data-y>Tutup</button></div>`);$('[data-y]',m).onclick=()=>m.close();}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-board]');if(b)Board.open(b.dataset.board);});
+
+/* ---------- PENCAPAIAN (kosmetik, skin pesawat, koin) ---------- */
+const hkSv=()=>{const g=G();return g.hk||(g.hk={st:{},seen:0,ch:0,tab:1});};
+const hkCnt=min=>Object.values(hkSv().st).filter(v=>v>=min).length;
+const endE=()=>(G().endless||{});
+const statG=()=>{const g=G();return g.stat||(g.stat={perfect:0,missions:0});};
+const ACH=[
+ {id:'a_first',ic:'✍',n:'Goresan Pertama',d:'Selesaikan 1 latihan goresan di Dojo Hokusai.',rw:[{t:'coin',v:10}],pg:()=>[hkCnt(1),1]},
+ {id:'a_hk10',ic:'🖌',n:'Tangan Mantap',d:'Raih minimal ★★ pada 10 kanji di Dojo Hokusai.',rw:[{t:'acc',id:'x_kanzashi'}],pg:()=>[hkCnt(2),10]},
+ {id:'a_hk15',ic:'🌊',n:'Ombak Kuas',d:'Raih ★★★ pada 15 kanji di Dojo Hokusai.',rw:[{t:'plane',id:'nami'}],pg:()=>[hkCnt(3),15]},
+ {id:'a_hk25',ic:'👘',n:'Murid Hokusai',d:'Raih ★★★ pada 25 kanji di Dojo Hokusai.',rw:[{t:'outfit',id:'x_hokusai'}],pg:()=>[hkCnt(3),25]},
+ {id:'a_hk50',ic:'🎨',n:'Maestro Goresan',d:'Raih ★★★ pada 50 kanji di Dojo Hokusai.',rw:[{t:'acc',id:'x_fude'},{t:'pilot',id:'hokusai'}],pg:()=>[hkCnt(3),50]},
+ {id:'a_chal',ic:'⏱',n:'Jari Kilat',d:'Capai skor 300 di Tantangan Urutan.',rw:[{t:'coin',v:25}],pg:()=>[hkSv().ch||0,300]},
+ {id:'a_perfect',ic:'🎯',n:'Misi Sempurna',d:'Selesaikan satu misi 10/10 tanpa satu pun salah.',rw:[{t:'coin',v:15}],pg:()=>[statG().perfect,1]},
+ {id:'a_perfect5',ic:'🦅',n:'Mata Elang',d:'Selesaikan 5 misi dengan jawaban sempurna.',rw:[{t:'coin',v:35}],pg:()=>[statG().perfect,5]},
+ {id:'a_end20',ic:'∞',n:'Penantang Arena',d:'Jawab 20 soal benar dalam satu run Arena.',rw:[{t:'coin',v:15}],pg:()=>[endE().best||0,20]},
+ {id:'a_combo12',ic:'🔥',n:'Kombo Membara',d:'Capai kombo 12 di Arena.',rw:[{t:'coin',v:20}],pg:()=>[endE().combo||0,12]},
+ {id:'a_end50',ic:'🌙',n:'Juara Arena',d:'Jawab 50 soal benar dalam satu run Arena.',rw:[{t:'coin',v:40}],pg:()=>[endE().best||0,50]},
+ {id:'a_score1500',ic:'🏆',n:'Bintang Amanogawa',d:'Capai skor 1500 di Arena Tsuru-sensei.',rw:[{t:'plane',id:'amanogawa'}],pg:()=>[endE().score||0,1500]},
+ {id:'a_clear8',ic:'🗾',n:'Pemulih Delapan Pulau',d:'Kalahkan boss Level 1 sampai 8.',rw:[{t:'coin',v:50}],pg:()=>{const g=G();return[[1,2,3,4,5,6,7,8].filter(i=>g.prog[i]&&g.prog[i].boss>0).length,8];}}
+];
+const rwText=r=>r.t==='coin'?`+${r.v} koin`:r.t==='plane'?`✈ ${PESAWAT[r.id].nama}`:r.t==='outfit'?`👘 ${CUSTOM.outfit.find(x=>x.id===r.id).n}`:r.t==='acc'?`🎀 ${CUSTOM.acc.find(x=>x.id===r.id).n}`:`🧑‍✈️ Pilot ${PILOTS[r.id].nama}`;
+const Ach={busy:false,
+ check(){const g=G();if(!g||!g.prog||this.busy)return;this.busy=true;
+  try{const A=g.ach||(g.ach={});const got=[];
+   ACH.forEach(a=>{if(A[a.id])return;let p;try{p=a.pg();}catch(e){return;}if(p[0]<p[1])return;A[a.id]=Date.now();got.push(a);
+    a.rw.forEach(r=>{if(r.t==='coin')g.coins+=r.v;else if(r.t==='plane'){if(!g.planes.includes(r.id))g.planes.push(r.id);}
+     else if(r.t==='pilot'){if(!g.pilots.includes(r.id))g.pilots.push(r.id);}
+     else{const key=r.t+':'+r.id;g.unlocked=g.unlocked||[];if(!g.unlocked.includes(key))g.unlocked.push(key);}});});
+   if(got.length){persist();got.forEach((a,i)=>setTimeout(()=>this.pop(a),i*2200));}}
+  finally{this.busy=false;}},
+ pop(a){const d=document.createElement('div');d.className='ach-pop';d.innerHTML=`<div class="ach-ic">${a.ic}</div><div><small>Pencapaian terbuka!</small><b>${esc(a.n)}</b><span>${a.rw.map(rwText).join(' · ')}</span></div>`;document.body.appendChild(d);try{Snd.sfx('unlock');}catch(e){}setTimeout(()=>d.classList.add('out'),3600);setTimeout(()=>d.remove(),4200);}};
+(function(){const _p=persist;persist=function(){_p.apply(this,arguments);try{Ach.check();}catch(e){}};})();
+SC.ach={enter(root){
+ const g=G(),A=g.ach||{};Snd.bgm('lobby');const n=ACH.filter(a=>A[a.id]).length;
+ root.innerHTML=`<div class="scr bgnight"><div class="stars"></div>${topbar('🏅 Pencapaian','lobby',coinsHTML(g.coins))}<p class="note c">${n}/${ACH.length} terbuka · hadiah: kosmetik karakter, skin pesawat, pilot, dan koin</p>
+  <div class="scroll"><div class="list">${ACH.map(a=>{const p=a.pg(),done=!!A[a.id],pc=Math.min(100,Math.round(p[0]/p[1]*100));
+   return`<div class="card ach${done?' ok':''}"><div class="ach-i">${done?a.ic:'🔒'}</div><div class="c-tx"><b>${esc(a.n)}</b><small>${esc(a.d)}</small><div class="ach-bar"><i style="width:${done?100:pc}%"></i></div><small class="ach-rw">${done?'✅ Diambil · ':'Hadiah: '}${a.rw.map(rwText).join(' · ')}${done?'':` · ${Math.min(p[0],p[1])}/${p[1]}`}</small></div></div>`;}).join('')}</div></div></div>`;
+}};
+
+/* ---------- MESIN GORESAN ---------- */
+const HK={svg:null,cache:{},
+ prep(){if(this.svg)return;const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('width','0');s.setAttribute('height','0');s.style.cssText='position:absolute;left:-9999px;top:0;visibility:hidden';document.body.appendChild(s);this.svg=s;},
+ info(ch){if(this.cache[ch])return this.cache[ch];const st=STROKES[ch];if(!st)return null;this.prep();
+  const strokes=st.map(d=>{const p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',d);this.svg.appendChild(p);
+   const L=p.getTotalLength(),N=Math.max(8,Math.min(40,Math.round(L/3))),pts=[];for(let i=0;i<=N;i++){const q=p.getPointAtLength(L*i/N);pts.push([q.x,q.y]);}
+   this.svg.removeChild(p);return{d,L,pts,path:new Path2D(d)};});
+  return this.cache[ch]={ch,strokes};}};
+const hkD=(p,q)=>Math.hypot(p[0]-q[0],p[1]-q[1]);
+function hkPoly(p,Q){let m=1e9;for(let i=0;i<Q.length-1;i++){const x1=Q[i][0],y1=Q[i][1],dx=Q[i+1][0]-x1,dy=Q[i+1][1]-y1,l=dx*dx+dy*dy;let t=l?((p[0]-x1)*dx+(p[1]-y1)*dy)/l:0;t=t<0?0:t>1?1:t;const d=Math.hypot(p[0]-(x1+t*dx),p[1]-(y1+t*dy));if(d<m)m=d;}return m;}
+function hkJudge(u,t,tol){
+ const P=t.pts,a=P[0],b=P[P.length-1];if(u.length<2)return{ok:false,why:'short'};
+ const us=u[0],ue=u[u.length-1],ds=hkD(us,a),de=hkD(ue,b),short=t.L<14;
+ if(!short&&hkD(us,b)<tol.s&&hkD(ue,a)<tol.e&&!(ds<tol.s&&de<tol.e))return{ok:false,why:'dir'};
+ if(ds>tol.s)return{ok:false,why:'start'};if(de>tol.e)return{ok:false,why:'end'};if(short)return{ok:true};
+ let sum=0;u.forEach(p=>{sum+=hkPoly(p,P);});if(sum/u.length>tol.avg)return{ok:false,why:'shape'};
+ let mx=0;P.forEach(p=>{const d=hkPoly(p,u);if(d>mx)mx=d;});if(mx>tol.cov)return{ok:false,why:'cover'};
+ return{ok:true};}
+const HK_TOL={trace:{s:19,e:23,avg:11.5,cov:21},recall:{s:17,e:21,avg:10.5,cov:19}};
+const HK_MSG={start:'Mulai dari titik hijau.',end:'Tarik sampai ke ujung goresan.',dir:'Arahnya terbalik. Ikuti arah panah.',shape:'Ikuti bentuk garis putus-putus.',cover:'Garisnya belum menutupi seluruh goresan.',short:'Tarik lebih panjang.'};
+const hkPool=()=>{const g=G();return KANJI.filter(k=>STROKES[k.k]&&STROKES[k.k].length===k.gor&&(g.learned[k.k]||k.lv===1));};
+const hkAll=()=>KANJI.filter(k=>STROKES[k.k]&&STROKES[k.k].length===k.gor);
+const starsTxt=n=>'★'.repeat(n)+'☆'.repeat(3-n);
+function hkGrid(c,S){c.save();c.fillStyle='rgba(8,12,48,.92)';c.fillRect(0,0,S,S);c.strokeStyle='rgba(255,255,255,.12)';c.lineWidth=1;c.setLineDash([5,5]);c.strokeRect(1,1,S-2,S-2);c.beginPath();c.moveTo(S/2,0);c.lineTo(S/2,S);c.moveTo(0,S/2);c.lineTo(S,S/2);c.stroke();c.restore();}
+function hkStroke(c,sc,st,col,lw,part,dash,off){c.save();c.scale(sc,sc);c.lineCap='round';c.lineJoin='round';c.strokeStyle=col;c.lineWidth=lw;
+ if(dash)c.setLineDash(dash),c.lineDashOffset=off||0;else if(part!=null&&part<1)c.setLineDash([st.L*part+.01,st.L*3]);c.stroke(st.path);c.restore();}
+function hkBadge(c,sc,st,i,col,all){const p=st.pts[0];let dup=0;if(all)for(let j=0;j<i-1;j++)if(hkD(all[j].pts[0],p)<7)dup++;const bx=p[0]*sc-7-dup*14,by=p[1]*sc-7-dup*3;c.save();c.fillStyle=col||'#1b2570';c.strokeStyle='#ffd24a';c.lineWidth=1.4;c.beginPath();c.arc(bx,by,8.5,0,7);c.fill();c.stroke();c.fillStyle='#fff';c.font='800 11px sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText(i,bx,by+.5);c.restore();}
+function hkStart(c,sc,st,t,rm){const p=st.pts[0],q=st.pts[Math.min(4,st.pts.length-1)],pl=rm?.5:.5+.5*Math.sin(t*6);
+ c.save();c.fillStyle='rgba(61,245,160,'+(.25+.25*pl)+')';c.beginPath();c.arc(p[0]*sc,p[1]*sc,11+4*pl,0,7);c.fill();c.fillStyle='#3df5a0';c.strokeStyle='#fff';c.lineWidth=1.6;c.beginPath();c.arc(p[0]*sc,p[1]*sc,5.5,0,7);c.fill();c.stroke();
+ const a=Math.atan2(q[1]-p[1],q[0]-p[0]);c.translate(p[0]*sc+Math.cos(a)*17,p[1]*sc+Math.sin(a)*17);c.rotate(a);c.fillStyle='#3df5a0';c.beginPath();c.moveTo(7,0);c.lineTo(-4,-5);c.lineTo(-4,5);c.closePath();c.fill();c.restore();}
+function hkFit(root,cv,extra){const w=root.clientWidth,h=root.clientHeight,s=Math.max(200,Math.min(w-28,h-extra,460)),d=Math.min(window.devicePixelRatio||1,2);cv.style.width=cv.style.height=s+'px';cv.width=cv.height=Math.floor(s*d);return{size:s,dpr:d};}
+const hkToU=(cv,e)=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)/r.width*109,(e.clientY-r.top)/r.height*109];};
+
+/* ---------- PULAU HOKUSAI: pulau, aturan buka, hub ---------- */
+ISLANDS.push({id:11,kind:11,x:-950,y:-1950,s:.9,landR:210,nama:'Dojo Hokusai'});
+LOCK_MSG[11]='Kabut Munashi menyelimuti Dojo Hokusai! Kalahkan Raiko-Orochi (Level 2) dulu.';
+SC.dojo={enter(root){
+ const g=G(),H=hkSv(),all=hkAll(),pool=new Set(hkPool().map(k=>k.k));Snd.bgm('l3');let lv=H.tab||1;
+ const tot=all.length,m3=hkCnt(3),stN=Object.values(H.st).reduce((a,b)=>a+b,0);
+ const draw=()=>{const ks=all.filter(k=>k.lv===lv);
+  root.innerHTML=`<div class="scr hub dojo"><div class="stars"></div><div class="hub-wm" aria-hidden="true">筆</div>${topbar('✍ Dojo Hokusai','x',coinsHTML(g.coins))}
+   <div class="hub-list"><div class="panel hk-card"><div class="hk-fig">${portrait('hokusai',{crop:'bust'})}</div><div class="hk-tx"><b>Katsushika Hokusai</b><p>Lihat, telusuri, lalu tulis kanji dari ingatan. Urutan goresan adalah nyawa tiap kanji.</p><div class="tr-rows"><i>Kanji ★★★:</i> <b>${m3}/${tot}</b><br><i>Total bintang:</i> <b>${stN}</b><br><i>Rekor Tantangan:</i> <b>${H.ch||0}</b></div></div></div>
+   <div class="hk-btns"><button class="btn gold" id="hkChal">⏱ Tantangan Urutan</button><button class="btn" id="hkAch">🏅 Pencapaian</button></div>
+   ${Board.html('hk',3)}
+   <div class="tabs c hk-tabs">${[1,2,3,4,5,6,7,8].map(i=>`<button class="tab${i===lv?' on':''}" data-lv="${i}">Lv ${i}</button>`).join('')}</div>
+   <div class="hk-grid">${ks.map(k=>{const ok=pool.has(k.k),s=H.st[k.k]||0;return`<button class="hk-c${ok?'':' lock'}" data-k="${k.k}"><b>${ok?k.k:'?'}</b><small>${ok?esc(k.arti):'terkunci'}</small><em>${ok?starsTxt(s):'🔒'}</em></button>`;}).join('')}</div></div></div>`;
+  $('.topbar [data-go]',root).removeAttribute('data-go');$('.topbar .btn',root).onclick=()=>Scenes.go('world',{mode:'map',from:ISLANDS.findIndex(i=>i.id===11)});};
+ draw();
+ root.addEventListener('click',e=>{
+  const t=e.target.closest('[data-lv]');if(t){lv=H.tab=+t.dataset.lv;draw();return;}
+  const c=e.target.closest('.hk-c');if(c){if(c.classList.contains('lock')){toast('Buka kanji ini dulu lewat Pelatihan Awal di pulau levelnya.');return;}Scenes.go('hkstroke',{k:c.dataset.k});return;}
+  if(e.target.closest('#hkChal')){Scenes.go('hkchal');return;}
+  if(e.target.closest('#hkAch')){Scenes.go('ach');}});
+ if(!H.seen){H.seen=1;persist();Dialog.play([{w:'hokusai',t:'Hohoh, pilot muda! Aku Katsushika Hokusai, pelukis yang belum puas sebelum seratus goresan terasa hidup.'},{w:'hokusai',t:'Setiap kanji punya napas. Goresan pertama mengalir dari atas ke bawah, dari kiri ke kanan. Urutan yang benar adalah nyawanya.'},{w:'hokusai',t:'Di sini kamu akan melihat kuasku, menelusuri garisnya, lalu menulis dari ingatan. Siapkan jarimu!'}],null);}
+}};
+
+/* ---------- LATIHAN GORESAN (lihat, telusuri, ingatan) ---------- */
+let hkResize=null;
+SC.hkstroke={enter(root,a){
+ const g=G(),H=hkSv(),k=KANJI_BY[a.k],I=HK.info(a.k),n=I.strokes.length,pool=hkPool();
+ let ph='show',done=0,mist=0,hints=0,fails=0,tm=0,pts=null,bad=null,guide=false,over=false,glow=0,tail=0;
+ root.innerHTML=`<div class="scr hkl"><div class="stars"></div>${topbar('✍ '+esc(k.arti),'dojo',coinsHTML(g.coins))}
+  <div class="hk-top"><div class="hk-fig sm">${portrait('hokusai',{crop:'bust'})}</div><div class="hk-say panel" id="hkSay"></div></div>
+  <div class="hk-steps" id="hkSteps"><span>① Lihat</span><span>② Telusuri</span><span>③ Ingatan</span></div>
+  <div class="hk-box"><canvas id="hkC"></canvas></div><div class="hk-info" id="hkInfo"></div>
+  <div class="hk-ctl"><button class="btn ghost" id="hkRe">↻ Ulangi</button><button class="btn" id="hkHint" hidden>💡 Petunjuk</button><button class="btn gold" id="hkNext">Lanjut ▶</button></div></div>`;
+ Snd.bgm('l3');const cv=$('#hkC'),ctx=cv.getContext('2d');let size=260,dpr=1;
+ const fit=()=>{const r=hkFit(root,cv,330);size=r.size;dpr=r.dpr;};fit();hkResize=fit;window.addEventListener('resize',fit);
+ const durs=I.strokes.map(s=>RM()?.01:Math.max(.55,Math.min(1.5,.35+s.L/110))),GAP=.3,total=durs.reduce((x,y)=>x+y+GAP,0)+1.6;
+ const say=t=>{$('#hkSay').textContent=t;};
+ const info=()=>{$('#hkInfo').innerHTML=ph==='recall'?`Tulis kanji: <b>${esc(k.arti)}</b> · bacaan ${esc(k.baca)}${DB.settings.romaji?` (${toRomaji(k.baca)})`:''}<br><small>Goresan ${Math.min(done+1,n)}/${n}</small>`:`<b class="hk-k">${k.k}</b> ${esc(k.arti)} · ${esc(k.baca)} · ${n} goresan${ph==='trace'?`<br><small>Goresan ${Math.min(done+1,n)}/${n}</small>`:''}`;};
+ const setPhase=p=>{ph=p;done=0;fails=0;guide=false;pts=null;bad=null;tm=0;over=false;
+  if(p==='recall'){mist=0;hints=0;}
+  $$('#hkSteps span').forEach((s,i)=>s.classList.toggle('on',i===['show','trace','recall'].indexOf(p)));
+  $('#hkNext').hidden=p!=='show';$('#hkHint').hidden=p!=='recall';
+  say(p==='show'?`Perhatikan kuasku. Kanji ini punya ${n} goresan: ikuti urutan dan arahnya.`:p==='trace'?'Sekarang ikuti garisnya. Mulai dari titik hijau, tarik searah panah.':'Tanpa garis bantu. Tulis kanji dari ingatanmu, goresan demi goresan.');info();};
+ const burst=()=>{glow=.5;};
+ const finish=()=>{over=true;const stars=mist===0&&hints===0?3:mist<=2?2:1,old=H.st[k.k]||0;
+  let coins=0;if(!old)coins=3+(stars-1)*2;else if(stars>old)coins=(stars-old)*2;H.st[k.k]=Math.max(old,stars);g.coins+=coins;persist();Snd.sfx('win');
+  const idx=pool.findIndex(x=>x.k===k.k),nx=pool[idx+1];
+  const cm=stars===3?'Goresanmu hidup! Kuasku pun iri.':stars===2?'Hampir sempurna. Satu napas lagi, dan kamu menguasainya.':'Tidak apa-apa. Seratus kali menulis, barulah tangan benar-benar paham.';
+  const m=modal(`<h2 class="mdl-h">🖌 Goresan selesai!</h2><div class="kd-big" style="font-size:4.5rem">${k.k}</div><div class="res-st">${starsTxt(stars)}</div><p class="mdl-msg c">Salah <b>${mist}</b> · petunjuk <b>${hints}</b>${coins?` · <b>+${coins}</b> koin`:''}</p><p class="mdl-msg c"><i>${cm}</i></p>
+   <div class="mdl-col">${nx?'<button class="btn gold" data-a="n">Kanji berikutnya ▶</button>':''}<button class="btn${nx?'':' gold'}" data-a="r">↻ Ulangi</button><button class="btn ghost" data-a="h">Kembali ke Dojo</button></div>`,{noClose:true});
+  m.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;m.close();const t=b.dataset.a;if(t==='n')Scenes.go('hkstroke',{k:nx.k});else if(t==='r')Scenes.go('hkstroke',{k:a.k});else Scenes.go('dojo');});};
+ const stageDone=()=>{over=true;burst();if(ph==='trace'){say('Bagus! Sekarang tanpa garis bantu.');setTimeout(()=>setPhase('recall'),1100);}else{say('Selesai! Kanjinya utuh.');setTimeout(finish,700);}};
+ const endStroke=u=>{if(over||u.length<2)return;const tol=HK_TOL[ph];let r=hkJudge(u,I.strokes[done],tol);
+  if(r.ok){done++;fails=0;guide=false;Snd.sfx('ok');vib(15);burst();info();if(done>=n)stageDone();return;}
+  if(ph==='recall'){for(let j=done+1;j<n;j++)if(hkJudge(u,I.strokes[j],tol).ok){r={ok:false,why:'order',j:j+1};break;}mist++;fails++;if(fails>=2)guide=true;}
+  bad={pts:u,t:0};Snd.sfx('bad');vib([30,20,30]);
+  say(r.why==='order'?`Urutan salah: itu goresan ke-${r.j}. Sekarang goresan ke-${done+1}.`:HK_MSG[r.why]);};
+ cv.style.touchAction='none';
+ cv.addEventListener('pointerdown',e=>{if(ph==='show'||over)return;try{cv.setPointerCapture(e.pointerId);}catch(_){}pts=[hkToU(cv,e)];e.preventDefault();});
+ cv.addEventListener('pointermove',e=>{if(!pts)return;const p=hkToU(cv,e),l=pts[pts.length-1];if(hkD(p,l)>.8)pts.push(p);});
+ const up=e=>{if(!pts)return;const u=pts;u.push(hkToU(cv,e));pts=null;endStroke(u);};
+ cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',()=>{pts=null;});
+ $('#hkRe').onclick=()=>{setPhase(ph);};
+ $('#hkNext').onclick=()=>{Snd.sfx('click');setPhase('trace');};
+ $('#hkHint').onclick=()=>{if(ph!=='recall'||over)return;if(!guide){hints++;guide=true;Snd.sfx('unlock');say('Itu petunjuknya. Tarik dari titik hijau.');}};
+ const draw=()=>{const c=ctx,S=size,sc=S/109,rm=RM();c.setTransform(dpr,0,0,dpr,0,0);hkGrid(c,S);
+  if(glow>0){c.save();c.globalAlpha=Math.min(.35,glow);c.fillStyle='#ffd24a';c.fillRect(0,0,S,S);c.restore();}
+  if(ph==='show'){let t=tm;for(let i=0;i<n;i++){if(t<0)break;const p=Math.min(1,t/durs[i]);hkStroke(c,sc,I.strokes[i],'#ffe27a',5.4,p);hkBadge(c,sc,I.strokes[i],i+1,null,I.strokes);t-=durs[i]+GAP;}if(tm>total)tm=0;return;}
+  if(ph==='trace')I.strokes.forEach((s,i)=>{if(i>=done)hkStroke(c,sc,s,'rgba(255,255,255,.14)',5);});
+  I.strokes.forEach((s,i)=>{if(i<done){hkStroke(c,sc,s,'#ffd24a',5.4);hkBadge(c,sc,s,i+1,null,I.strokes);}});
+  if(!over&&done<n&&(ph==='trace'||guide)){const s=I.strokes[done];hkStroke(c,sc,s,'rgba(255,226,122,.9)',4.2,null,[7,7],rm?0:-tm*18);hkStart(c,sc,s,tm,rm);}
+  if(bad){bad.t+=.016;c.save();c.globalAlpha=Math.max(0,1-bad.t*2);c.scale(sc,sc);c.strokeStyle='#ff4a5a';c.lineWidth=4;c.lineCap='round';c.lineJoin='round';c.beginPath();bad.pts.forEach((p,i)=>i?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1]));c.stroke();c.restore();if(bad.t>.5)bad=null;}
+  if(pts&&pts.length>1){c.save();c.scale(sc,sc);c.strokeStyle='#27e8ff';c.shadowColor='#27e8ff';c.shadowBlur=8;c.lineWidth=4.2;c.lineCap='round';c.lineJoin='round';c.beginPath();pts.forEach((p,i)=>i?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1]));c.stroke();c.restore();}};
+ setPhase('show');
+ Loop.fn=dt=>{tm+=dt;if(glow>0)glow-=dt;draw();};
+},
+exit(){if(hkResize){window.removeEventListener('resize',hkResize);hkResize=null;}}};
+
+/* ---------- TANTANGAN URUTAN (skor tertinggi) ---------- */
+SC.hkchal={enter(root){
+ const g=G(),H=hkSv(),pool=hkPool().filter(k=>k.gor>=2);
+ const S={t:60,score:0,n:0,combo:0,bestC:0,cur:null,I:null,done:0,flash:0,bad:-1,badT:0,over:false,go:false,last:''};
+ root.innerHTML=`<div class="scr hkl"><div class="stars"></div>${topbar('⏱ Tantangan Urutan','dojo',coinsHTML(g.coins))}
+  <div class="hk-hud"><div class="hk-tm"><i id="hkTb"></i></div><div class="hk-sc">Skor <b id="hkSc">0</b> · Kombo <b id="hkCb">0</b></div></div>
+  <div class="hk-info" id="hkInfo">Ketuk goresan sesuai urutan yang benar. Salah: -3 detik. Selesai satu kanji: +2 detik.</div>
+  <div class="hk-box"><canvas id="hkC"></canvas></div>
+  <div class="hk-ctl"><button class="btn gold" id="hkGo">▶ Mulai (60 detik)</button></div></div>`;
+ Snd.bgm('l3');const cv=$('#hkC'),ctx=cv.getContext('2d');let size=260,dpr=1;
+ const fit=()=>{const r=hkFit(root,cv,300);size=r.size;dpr=r.dpr;};fit();hkResize=fit;window.addEventListener('resize',fit);
+ const hud=()=>{$('#hkSc').textContent=S.score;$('#hkCb').textContent=S.combo;$('#hkTb').style.width=Math.max(0,S.t/75*100)+'%';};
+ const next=()=>{const c=pool.filter(k=>k.k!==S.last),k=(c.length?c:pool)[Math.floor(Math.random()*(c.length||pool.length))];S.last=k.k;S.cur=k;S.I=HK.info(k.k);S.done=0;
+  $('#hkInfo').innerHTML=`Ketuk urutan goresan: <b class="hk-k">${esc(k.arti)}</b> · ${esc(k.baca)} <small>(${k.gor} goresan)</small>`;};
+ const end=()=>{S.over=true;const rank=Board.add('hk',{s:S.score,n:S.n,c:S.bestC}),nb=S.score>(H.ch||0);H.ch=Math.max(H.ch||0,S.score);persist();Snd.sfx(S.score>0?'win':'bad');
+  const m=modal(`<h2 class="mdl-h">⏱ Waktu habis!</h2><p class="mdl-msg c">Skor: <b>${S.score}</b>${nb?' · <b>Rekor baru!</b>':''}<br>Kanji selesai: <b>${S.n}</b> · Kombo terbaik: <b>${S.bestC}</b>${rank?`<br>Peringkat <b>#${rank}</b> 🏆`:''}</p>${Board.rows('hk',5,Board.arr('hk')[rank-1])}<div class="mdl-col"><button class="btn gold" data-a="r">↻ Main Lagi</button><button class="btn ghost" data-a="h">Kembali ke Dojo</button></div>`,{noClose:true});
+  m.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;m.close();Scenes.go(b.dataset.a==='r'?'hkchal':'dojo');});};
+ cv.style.touchAction='none';
+ cv.addEventListener('pointerdown',e=>{if(!S.go||S.over||!S.cur)return;e.preventDefault();const u=hkToU(cv,e);let bi=-1,bd=1e9;
+  S.I.strokes.forEach((s,i)=>{const d=hkPoly(u,s.pts);if(d<bd){bd=d;bi=i;}});if(bd>12||bi<S.done)return;
+  if(bi===S.done){S.done++;Snd.sfx('ok');vib(12);if(S.done>=S.I.strokes.length){S.score+=S.I.strokes.length*10+Math.min(10,S.combo)*5;S.combo++;S.bestC=Math.max(S.bestC,S.combo);S.n++;S.t=Math.min(75,S.t+2);S.flash=.4;Snd.sfx('coin');setTimeout(()=>{if(!S.over)next();},320);}hud();}
+  else{S.combo=0;S.t-=3;S.bad=bi;S.badT=.45;Snd.sfx('bad');vib([30,20,30]);hud();}});
+ $('#hkGo').onclick=()=>{$('#hkGo').hidden=true;S.go=true;next();hud();Snd.sfx('unlock');};
+ Loop.fn=dt=>{if(S.go&&!S.over){S.t-=dt;if(S.t<=0){S.t=0;hud();end();}else hud();}
+  if(S.flash>0)S.flash-=dt;if(S.badT>0){S.badT-=dt;if(S.badT<=0)S.bad=-1;}
+  const c=ctx,sc=size/109;c.setTransform(dpr,0,0,dpr,0,0);hkGrid(c,size);
+  if(S.flash>0){c.save();c.globalAlpha=Math.min(.3,S.flash);c.fillStyle='#ffd24a';c.fillRect(0,0,size,size);c.restore();}
+  if(!S.cur){c.save();c.fillStyle='rgba(255,255,255,.35)';c.font='800 22px "Noto Sans JP",sans-serif';c.textAlign='center';c.fillText('筆',size/2,size/2+8);c.restore();return;}
+  S.I.strokes.forEach((s,i)=>{if(i<S.done){hkStroke(c,sc,s,'#ffd24a',5.4);hkBadge(c,sc,s,i+1,null,S.I.strokes);}else hkStroke(c,sc,s,i===S.bad?'#ff4a5a':'rgba(170,190,255,.55)',5.2);});};
+},
+exit(){if(hkResize){window.removeEventListener('resize',hkResize);hkResize=null;}}};
+
+/* ---------- sprite pulau Dojo Hokusai ---------- */
+function sceneH(g){
+ g.fillStyle='#3a2a6a';g.beginPath();g.moveTo(170,205);g.lineTo(262,92);g.lineTo(356,205);g.closePath();g.fill();
+ g.fillStyle='#f4efff';g.beginPath();g.moveTo(236,122);g.lineTo(262,92);g.lineTo(288,122);g.lineTo(274,116);g.lineTo(262,127);g.lineTo(250,115);g.closePath();g.fill();
+ const wg=g.createLinearGradient(0,110,0,215);wg.addColorStop(0,'#3a76c8');wg.addColorStop(1,'#10285a');g.fillStyle=wg;
+ g.beginPath();g.moveTo(58,215);g.bezierCurveTo(62,150,112,96,176,100);g.bezierCurveTo(204,104,216,126,198,138);g.bezierCurveTo(186,130,168,134,164,152);g.bezierCurveTo(160,178,180,200,206,215);g.closePath();g.fill();
+ g.strokeStyle='#f4f8ff';g.lineWidth=3;g.lineCap='round';g.fillStyle='#fff';
+ [[178,100,188,86],[192,104,206,94],[200,114,216,110]].forEach(([x,y,x2,y2])=>{g.beginPath();g.moveTo(x,y);g.lineTo(x2,y2);g.stroke();g.beginPath();g.arc(x2,y2,3,0,7);g.fill();});
+ g.strokeStyle='rgba(255,255,255,.45)';g.lineWidth=2;g.beginPath();g.moveTo(84,196);g.bezierCurveTo(100,150,130,126,166,120);g.stroke();
+ g.fillStyle='#2a1230';g.fillRect(300,176,140,40);
+ g.fillStyle='#7a1d2a';g.beginPath();g.moveTo(286,150);g.quadraticCurveTo(370,138,454,150);g.lineTo(440,164);g.quadraticCurveTo(370,152,300,164);g.closePath();g.fill();
+ g.strokeStyle='#ffc94a';g.lineWidth=2;g.beginPath();g.moveTo(286,150);g.quadraticCurveTo(370,138,454,150);g.stroke();
+ g.fillStyle='#e8d8c0';g.fillRect(310,164,120,40);g.fillStyle='#7a1d2a';[310,350,390,424].forEach(x=>g.fillRect(x,164,6,42));
+ g.fillStyle='#15131f';g.fillRect(346,176,48,28);
+ g.fillStyle='#ffc94a';g.font='bold 22px "Noto Sans JP",sans-serif';g.textAlign='center';g.fillText('道場',370,196);
+ g.fillStyle='#1d1a2b';g.fillRect(466,100,8,112);g.fillStyle='#b8222e';g.fillRect(466,128,8,8);
+ g.beginPath();g.moveTo(462,212);g.bezierCurveTo(456,226,458,238,470,246);g.bezierCurveTo(482,238,484,226,478,212);g.closePath();g.fillStyle='#e9e5ee';g.fill();
+ g.fillStyle='#ffc94a';g.font='800 56px "Noto Sans JP",sans-serif';g.textAlign='center';g.fillText('筆',262,246);
+ ISL_AMB[11]={};}
+SCEN.push(sceneH);
+(function(){const _a2=ambient2;ambient2=function(g,I,t,rm){_a2(g,I,t,rm);if(I.kind!==11)return;const p=rm?0:t;g.save();g.globalCompositeOperation='lighter';
+ for(let i=0;i<9;i++){const u=rm?.5:((p*.12+i*.111)%1);g.globalAlpha=Math.sin(u*Math.PI)*.9;g.fillStyle=i%2?'#ff5a6a':'#ffd7de';g.save();g.translate(90+i*42+Math.sin(p*.9+i)*16,40+u*190);g.rotate(u*6+i);g.beginPath();g.ellipse(0,0,4,7,0,0,7);g.fill();g.restore();}
+ const pl=rm?.5:.5+.5*Math.sin(p*1.6);g.globalAlpha=.25+.2*pl;g.strokeStyle='#ffd7de';g.lineWidth=3;g.beginPath();g.arc(176,128,28+pl*8,Math.PI*1.1,Math.PI*1.9);g.stroke();g.restore();};})();
 
 /* =====================================================================
    8. BOOT
